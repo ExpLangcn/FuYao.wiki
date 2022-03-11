@@ -19,6 +19,7 @@ logs目录删掉重新创建（包括logs目录下的子目录）
 ## libpcap.so.0.8
 
 <img width="1592" alt="image" src="https://user-images.githubusercontent.com/52586866/157865162-9c6c0395-adaf-47ba-b1c0-c34f6b9c2f36.png">
+
 ### 解决
 
 ```
@@ -34,3 +35,11 @@ locate libpcap
 既然这样，那就再建一个软链接文件就好了：
 ln -s libpcap.so.1.5.3 libpcap.so.0.8
 ```
+
+## httpx结果为空
+
+<img width="506" alt="image" src="https://user-images.githubusercontent.com/52586866/157870296-4a589d9c-ea47-4b07-99a4-d89dfc53a0ca.png">
+
+## 解决
+
+单纯的就是目标不存活 所以为空。
