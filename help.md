@@ -43,3 +43,11 @@ ln -s libpcap.so.1.5.3 libpcap.so.0.8
 ## 解决
 
 单纯的就是目标不存活 所以为空。
+
+# Could not read providers from /root/.config/subfinder/provider-config.yaml: open /root/.config/subfinder/provider-config.yaml: no such file or directory
+
+<img width="1089" alt="image" src="https://user-images.githubusercontent.com/52586866/157895617-fc9eb112-b3f9-4a23-84ad-4329b32d8dee.png">
+
+## 解决
+
+第一次运行会提示 后面在运行就不会提示这个了
